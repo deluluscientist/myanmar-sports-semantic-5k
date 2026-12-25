@@ -22,10 +22,10 @@ Designed for **low-resource Burmese NLP**, **multilingual embedding fine-tuning*
 from datasets import load_dataset
 
 # Default config: leakage-free, deduplicated, stratified splits (420 train / 55 val / 55 test)
-ds = load_dataset("pyaesonephyo/myanmar-sports-semantic-5k")
+ds = load_dataset("deluluscientist/myanmar-sports-semantic-5k")
 
 # Full raw 5,000-row corpus (including repeated/jittered rows for provenance)
-ds_raw = load_dataset("pyaesonephyo/myanmar-sports-semantic-5k", "raw_5k")
+ds_raw = load_dataset("deluluscientist/myanmar-sports-semantic-5k", "raw_5k")
 ```
 
 ### Load Locally (Parquet / JSONL / CSV)
