@@ -1,44 +1,12 @@
----
-pretty_name: Myanmar Sports Semantic 5K Dataset
-license: cc-by-sa-4.0
-language:
-  - my
-  - en
-multilinguality:
-  - multilingual
-task_categories:
-  - sentence-similarity
-  - feature-extraction
-  - text-retrieval
-tags:
-  - myanmar
-  - burmese
-  - sports
-  - semantic-similarity
-  - embeddings
-  - contrastive-learning
-  - code-switching
-  - rag
-  - low-resource-nlp
-size_categories:
-  - 1K<n<10K
-configs:
-  - config_name: default
-    default: true
-    data_files:
-      - split: train
-        path: data/train.parquet
-      - split: validation
-        path: data/validation.parquet
-      - split: test
-        path: data/test.parquet
-  - config_name: raw_5k
-    data_files:
-      - split: train
-        path: raw/myanmar_sports_semantic_5k_combined.csv
----
-
 # Myanmar Sports Semantic 5K Dataset
+
+[![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-blue.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
+[![Languages: Burmese & English](https://img.shields.io/badge/Languages-Burmese%20(my)%20%7C%20English%20(en)-brightgreen.svg)](#)
+[![Size: 5K Raw / 530 Clean](https://img.shields.io/badge/Size-5K%20Raw%20%7C%20530%20Clean-orange.svg)](#dataset-statistics)
+[![Tasks: Similarity · Retrieval · Embeddings](https://img.shields.io/badge/Tasks-Sentence%20Similarity%20%7C%20Retrieval%20%7C%20Embeddings-purple.svg)](#task-types)
+
+> **Tags:** `myanmar` · `burmese` · `sports` · `semantic-similarity` · `embeddings` · `contrastive-learning` · `code-switching` · `rag` · `low-resource-nlp`
+> **Configs:** `default` (`data/train.parquet`, `data/validation.parquet`, `data/test.parquet`) · `raw_5k` (`raw/myanmar_sports_semantic_5k_combined.csv`)
 
 A bilingual Burmese–English (`my`/`en`) semantic dataset covering domain-specific terminology, tactical concepts, paraphrases, cross-sport analogies, and multi-sense disambiguation across **five major sports**: **Football (ဘောလုံး)**, **Formula 1 (F1)**, **MMA (အမ်အမ်အေ)**, **Basketball (ဘတ်စကက်ဘော)**, and **Chess (စစ်တုရင်)**.
 
