@@ -1,0 +1,28 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Model training outputs & logs
+outputs/
+checkpoints/
+runs/
+wandb/
+*.ckpt
+
+# Local caches & temporary reports
+.cache/
+.hf_cache/
+*.tmp
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+.vscode/
+.idea/

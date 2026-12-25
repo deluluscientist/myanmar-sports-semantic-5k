@@ -1,0 +1,13 @@
+# Data auditing, cleaning, and Parquet/CSV/JSONL splitting
+numpy>=1.24.0
+pandas>=2.0.0
+pyarrow>=14.0.0
+scikit-learn>=1.3.0
+scipy>=1.11.0
+
+# Hugging Face Hub & embedding evaluation / fine-tuning
+datasets>=2.18.0
+huggingface-hub>=0.23.0
+sentence-transformers>=3.0.0
+torch>=2.1.0
+accelerate>=0.30.0
